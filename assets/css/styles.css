@@ -125,7 +125,7 @@ section{position:relative;z-index:1}
 .pc-divider{height:1px;background:var(--border);margin-bottom:24px}
 .pc-features{list-style:none;display:flex;flex-direction:column;gap:12px}
 .pc-features li{display:flex;gap:10px;align-items:flex-start;font-size:12px;color:var(--muted);line-height:1.6}
-.pc-features li::before{content:"&#8594;";color:var(--accent);flex-shrink:0;font-size:11px;margin-top:2px}
+.pc-features li::before{content:"→";color:var(--accent);flex-shrink:0;font-size:11px;margin-top:2px}
 .pc-btn{display:block;width:100%;margin-top:32px;padding:14px;text-align:center;font-family:var(--font-body);font-size:11px;letter-spacing:0.15em;text-transform:uppercase;text-decoration:none;transition:all 0.2s;border:1px solid var(--border);color:var(--muted)}
 .price-card.featured .pc-btn{background:var(--accent);border-color:var(--accent);color:var(--bg)}
 .pc-btn:hover{border-color:var(--accent);color:var(--accent)}
@@ -248,7 +248,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:40
 .port-cta-primary:hover{background:#e9c85d;transform:translateY(-1px);box-shadow:0 4px 16px rgba(212,175,55,0.3)}
 .port-cta-secondary{background:rgba(255,255,255,0.06);color:var(--text);border:1px solid var(--border)!important}
 .port-cta-secondary:hover{border-color:var(--accent)!important;color:var(--accent)}
-/* Custom cursor &#8212; desktop hover devices only */
+/* Custom cursor — desktop hover devices only */
 @media(hover:hover) and (pointer:fine){body{cursor:none}}
 @media(hover:none),(pointer:coarse){#cursor,#cursor-ring{display:none}}
 /* Keyboard focus indicator */
@@ -333,7 +333,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
 .pf-cta .section-lead{margin-left:auto;margin-right:auto}
 .footer-tagline{color:var(--muted);font-size:12px;font-weight:400}
 @media(max-width:900px){.pf-featured{grid-template-columns:1fr;gap:44px}}
-/* BOOK PAGE (/book/ &#8212; interim static checkout, mirrors rk-empires-site) */
+/* BOOK PAGE (/book/ — interim static checkout, mirrors rk-empires-site) */
 .book-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;max-width:1000px;margin:0 auto}
 .book-card{position:static}
 .book-points{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:28px}
