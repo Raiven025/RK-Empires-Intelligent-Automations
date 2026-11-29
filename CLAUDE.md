@@ -62,3 +62,11 @@ Or VS Code Live Server. **Do not open `index.html` as a `file:///` URL** — the
 - `work/`, `review/` and `backups/` are local only (in `.gitignore`).
 - Phone numbers: the Contact section shows the primary line +63 950 155 2926 and the WhatsApp second line +63 948 560 9968. WhatsApp buttons and `whatsapp-qr.png` keep the second line.
 - New pages use no dash characters.
+
+## Home hero and polish (added 2026-11-30)
+
+- The hero on `index.html` is two columns on a computer (`#hero.hero-v2`, `.hero-grid`): the headline, paragraph and buttons on the left, the emblem with three project cards on the right (`.hero-stage`, `.hero-card`). On phones it stacks and the text is centered.
+- It is generated: `work/projects-round1/hero_round2.py` holds the markup, the three cards (`CARDS`) and the styles (`HERO_CSS`, which also carries the small polish rules and the phone width fixes). The headline and paragraph are taken from the page itself and are never rewritten by the script.
+- The line "N projects in the portfolio" counts the projects automatically.
+- `styles.css` keeps its special characters in UTF-8 (the arrow in the Packages list). Never write them as HTML codes: a stylesheet does not read them.
+- Before publishing a change to a shared file, look at the whole home page, not only the changed block: `work/projects-round1/full_home.js`.
