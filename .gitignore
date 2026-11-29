@@ -14,3 +14,8 @@ Thumbs.db
 /rk-empires-platform/
 /rk-empires-api/
 /rk-empires-site/
+
+# Local work, review screenshots and backups (never published)
+/work/
+/review/
+/backups/

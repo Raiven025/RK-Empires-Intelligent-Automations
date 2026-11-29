@@ -50,3 +50,15 @@ Or VS Code Live Server. **Do not open `index.html` as a `file:///` URL** — the
 - Keep this CLAUDE.md updated whenever the site structure, branding, or conventions change — the owner expects it to always reflect the current state of the repo.
 - The Web3Forms access key, Calendly URL, WhatsApp number, and social links embedded in `index.html` are public-facing by design (documented in `README.md`); never add private keys or credentials to any frontend file.
 - Manual QA and deployment checklists live in `README.md` and `DEPLOYMENT.md` — the QA checklist there is the closest thing this repo has to a test suite.
+
+## Projects area (added 2026-11-30)
+
+- The menu and footer item is **Projects** (it replaced "Portfolio") and opens `/portfolio/`, the projects list. The address stays `/portfolio/` so old links keep working.
+- `portfolio/index.html` lists every project in four groups (`#websites`, `#go-high-level`, `#applications`, `#other-projects`), then the Brand Identity section. A "Download all projects (PDF)" button serves `assets/downloads/raiven-kaizer-moreno-portfolio.pdf`.
+- `portfolio/<slug>/index.html` is one page per project (same tab). Pictures live in `assets/images/projects/<slug>/`.
+- These pages are generated. Do not hand-edit them: change `work/projects-round1/build_projects.py` and run it. It reads the project texts from the PDF portfolio builder, so the site and the PDF stay the same, and it always starts from the untouched copies in `work/projects-round1/orig/`.
+- The two older case-study pages (`rk-empires-platform`, `subtrack`) keep their own text; the generator only adds their Screens block and the Projects label.
+- Checks before publishing: `work/projects-round1/check_site.py` (links, pictures, tabs) and `work/projects-round1/review_shots.js` (widths and review screenshots).
+- `work/`, `review/` and `backups/` are local only (in `.gitignore`).
+- Phone numbers: the Contact section shows the primary line +63 950 155 2926 and the WhatsApp second line +63 948 560 9968. WhatsApp buttons and `whatsapp-qr.png` keep the second line.
+- New pages use no dash characters.

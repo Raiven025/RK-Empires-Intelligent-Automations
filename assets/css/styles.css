@@ -125,7 +125,7 @@ section{position:relative;z-index:1}
 .pc-divider{height:1px;background:var(--border);margin-bottom:24px}
 .pc-features{list-style:none;display:flex;flex-direction:column;gap:12px}
 .pc-features li{display:flex;gap:10px;align-items:flex-start;font-size:12px;color:var(--muted);line-height:1.6}
-.pc-features li::before{content:"→";color:var(--accent);flex-shrink:0;font-size:11px;margin-top:2px}
+.pc-features li::before{content:"&#8594;";color:var(--accent);flex-shrink:0;font-size:11px;margin-top:2px}
 .pc-btn{display:block;width:100%;margin-top:32px;padding:14px;text-align:center;font-family:var(--font-body);font-size:11px;letter-spacing:0.15em;text-transform:uppercase;text-decoration:none;transition:all 0.2s;border:1px solid var(--border);color:var(--muted)}
 .price-card.featured .pc-btn{background:var(--accent);border-color:var(--accent);color:var(--bg)}
 .pc-btn:hover{border-color:var(--accent);color:var(--accent)}
@@ -248,7 +248,7 @@ footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:40
 .port-cta-primary:hover{background:#e9c85d;transform:translateY(-1px);box-shadow:0 4px 16px rgba(212,175,55,0.3)}
 .port-cta-secondary{background:rgba(255,255,255,0.06);color:var(--text);border:1px solid var(--border)!important}
 .port-cta-secondary:hover{border-color:var(--accent)!important;color:var(--accent)}
-/* Custom cursor — desktop hover devices only */
+/* Custom cursor &#8212; desktop hover devices only */
 @media(hover:hover) and (pointer:fine){body{cursor:none}}
 @media(hover:none),(pointer:coarse){#cursor,#cursor-ring{display:none}}
 /* Keyboard focus indicator */
@@ -333,7 +333,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
 .pf-cta .section-lead{margin-left:auto;margin-right:auto}
 .footer-tagline{color:var(--muted);font-size:12px;font-weight:400}
 @media(max-width:900px){.pf-featured{grid-template-columns:1fr;gap:44px}}
-/* BOOK PAGE (/book/ — interim static checkout, mirrors rk-empires-site) */
+/* BOOK PAGE (/book/ &#8212; interim static checkout, mirrors rk-empires-site) */
 .book-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;max-width:1000px;margin:0 auto}
 .book-card{position:static}
 .book-points{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:28px}
@@ -355,4 +355,48 @@ button.btn-secondary.book-pay-btn{border:1px solid rgba(255,255,255,0.15);backgr
   html{scroll-behavior:auto}
   .reveal{opacity:1;transform:none;transition:none}
   #cursor,#cursor-ring,#canvas-bg{display:none}
+}
+
+/* PROJECTS AREA (list on /portfolio/ and one page per project) */
+.proj-index{padding-top:40px!important;padding-bottom:30px!important}
+.proj-tools{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 26px}
+.proj-chip{font-size:11px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;padding:11px 18px;border:1px solid rgba(212,175,55,0.3);color:var(--text);text-decoration:none;transition:all 0.2s}
+.proj-chip:hover{border-color:var(--accent);color:var(--accent)}
+.proj-chip b{color:var(--accent);font-weight:600;margin-left:8px}
+.proj-download{display:flex;gap:20px;flex-wrap:wrap;align-items:center;border:1px solid var(--border);background:var(--bg2);padding:22px 26px}
+.proj-download p{font-size:12px;line-height:1.8;color:var(--muted);flex:1;min-width:220px;margin:0}
+.proj-download p strong{color:var(--text);font-weight:600}
+.proj-download .btn-primary{text-align:center}
+.proj-group .section-inner{padding-top:50px;padding-bottom:50px}
+.proj-group .section-lead{margin-bottom:36px}
+.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.proj-grid .port-card{display:flex;flex-direction:column}
+.proj-grid .port-body{display:flex;flex-direction:column;flex:1}
+.proj-grid .port-stack{margin-top:auto}
+.proj-grid .port-header{padding-top:22px}
+.port-thumb{display:block;aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid var(--border);background:var(--bg2)}
+.port-thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform 0.4s ease}
+.port-card:hover .port-thumb img{transform:scale(1.03)}
+.page-hero h1.proj-h1{font-size:clamp(28px,4.4vw,56px)}
+.case-body.proj-wide{max-width:980px}
+.proj-live{margin:-18px 0 40px}
+.proj-shot{margin:0 0 22px;border:1px solid var(--border);background:var(--bg2);padding:10px}
+.proj-shot img{display:block;width:100%;height:auto}
+.proj-shot figcaption{padding:12px 4px 4px;font-size:11px;line-height:1.7;color:var(--muted);text-align:center}
+.proj-shot.tall{max-width:440px;margin-left:auto;margin-right:auto}
+.proj-gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.proj-gallery .proj-shot{margin:0}
+.proj-gallery.one{grid-template-columns:1fr}
+.proj-gallery .proj-shot.tall{max-width:none}
+.case-list li>span{display:block}
+.case-list li>span strong{color:var(--text);font-weight:600}
+.proj-nav{display:flex;justify-content:space-between;gap:14px 24px;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:26px;margin:10px 0 30px}
+.proj-nav .breadcrumb{margin-bottom:0}
+@media(max-width:1100px){.proj-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){
+  .proj-grid,.proj-gallery{grid-template-columns:1fr}
+  .proj-download{padding:20px 18px}
+  .proj-download .btn-primary{width:100%;padding-left:16px;padding-right:16px}
+  .proj-chip{padding:10px 14px}
+  .proj-nav{flex-direction:column}
 }
