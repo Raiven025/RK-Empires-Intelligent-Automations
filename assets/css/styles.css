@@ -454,9 +454,6 @@ button.btn-secondary.book-pay-btn{border:1px solid rgba(255,255,255,0.15);backgr
 }
 
 /* POLISH (same brand, small touches) */
-.btn-primary,.btn-secondary{display:inline-block;text-align:center;line-height:1.45}
-.btn-primary{background:linear-gradient(135deg,#f0d77b 0%,#d4af37 46%,#b8860b 100%)}
-.btn-primary:hover{background:linear-gradient(135deg,#f6e39a 0%,#e2bf4d 46%,#c8961c 100%)}
 .stats-bar{background:linear-gradient(90deg,rgba(212,175,55,0.07) 0%,transparent 28%,transparent 72%,rgba(212,175,55,0.07) 100%)}
 .price-card:hover,.port-card:hover,.testi-card:hover{box-shadow:0 20px 50px rgba(0,0,0,0.5),0 0 0 1px rgba(212,175,55,0.2)}
 .testi-card{transition:border-color 0.2s,transform 0.2s,box-shadow 0.2s}
@@ -474,12 +471,36 @@ nav{border-bottom:1px solid rgba(212,175,55,0.08)}
   nav{padding:14px 16px}
   .nav-logo{font-size:15px;gap:8px;letter-spacing:0.05em}
   .nav-logo img{width:38px;height:38px}
-  .nav-cta{padding:9px 14px;letter-spacing:0.08em}
 }
 @media(max-width:330px){
   .about-photo-frame{width:210px;height:210px}
   .about-photo-frame img{width:206px;height:206px}
   .nav-logo{font-size:13px;gap:6px}
   .nav-logo img{width:32px;height:32px}
-  .nav-cta{padding:8px 10px;font-size:10px}
+}
+
+/* BUTTONS (one standard for every button: rounded, 47 px tall, 15.5 px bold, 28 px side padding) */
+.btn-primary,.btn-secondary,.pc-btn,.form-submit,.port-cta-btn,.nav-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:47px;padding:0 28px;border-radius:999px;font-family:var(--font-body);font-size:15.5px;font-weight:700;letter-spacing:0.4px;line-height:1.25;text-transform:none;text-align:center;text-decoration:none;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s,background 0.2s,border-color 0.2s,color 0.2s}
+/* filled gold */
+.btn-primary,.form-submit,.price-card.featured .pc-btn,.port-cta-primary{background:linear-gradient(135deg,#f0d77b 0%,#d4af37 46%,#b8860b 100%);color:#0d0d0d;border:1px solid #d4af37;box-shadow:0 8px 24px rgba(212,175,55,0.22),inset 0 1px 0 rgba(255,255,255,0.4)}
+.btn-primary:hover,.form-submit:hover,.price-card.featured .pc-btn:hover,.port-cta-primary:hover{background:linear-gradient(135deg,#f6e39a 0%,#e2bf4d 46%,#c8961c 100%);color:#0d0d0d;transform:translateY(-2px);box-shadow:0 12px 32px rgba(212,175,55,0.36),inset 0 1px 0 rgba(255,255,255,0.5)}
+/* gold outline */
+.btn-secondary,.pc-btn,.nav-cta,.port-cta-secondary,button.btn-secondary.book-pay-btn{background:rgba(212,175,55,0.06);color:var(--text);border:1px solid rgba(212,175,55,0.55)!important;box-shadow:none}
+.btn-secondary:hover,.pc-btn:hover,.nav-cta:hover,.port-cta-secondary:hover,button.btn-secondary.book-pay-btn:hover{background:rgba(212,175,55,0.16);border-color:var(--accent)!important;color:var(--accent3);transform:translateY(-2px)}
+.nav-cta::before{display:none}
+.pc-btn,.book-pay-btn{display:flex;width:100%}
+.form-submit{width:100%}
+.hero-v2 .hero-actions a{min-width:220px}
+/* small chips follow the same rounded shape */
+.social-btn,.proj-chip{border-radius:999px}
+@media(max-width:900px){
+  .btn-primary,.btn-secondary{font-size:clamp(12.5px,3.9vw,15.5px);padding:0 18px}
+  .audit-cta .btn-primary{width:100%;max-width:340px}
+  .hero-v2 .hero-actions a{min-width:0}
+}
+@media(max-width:420px){
+  .nav-cta{padding:0 18px}
+}
+@media(max-width:330px){
+  .nav-cta{padding:0 14px}
 }

@@ -70,3 +70,9 @@ Or VS Code Live Server. **Do not open `index.html` as a `file:///` URL** — the
 - The line "N projects in the portfolio" counts the projects automatically.
 - `styles.css` keeps its special characters in UTF-8 (the arrow in the Packages list). Never write them as HTML codes: a stylesheet does not read them.
 - Before publishing a change to a shared file, look at the whole home page, not only the changed block: `work/projects-round1/full_home.js`.
+
+## Button standard (added 2026-11-30)
+
+- Every button (`.btn-primary`, `.btn-secondary`, `.pc-btn`, `.form-submit`, `.port-cta-btn`, `.nav-cta`) is a pill: 47 px tall, 15.5 px bold (700), 28 px side padding, 0.4 px letter spacing, text as written (no forced capitals). Two looks only: gold filled for the main action, gold outline for the second one.
+- The rules are the BUTTONS block of `HERO_CSS` in `work/projects-round1/hero_round2.py`. Do not size a single button by hand.
+- Check after any change: `work/projects-round1/buttons_check.js` measures every button on seven pages at five widths.
