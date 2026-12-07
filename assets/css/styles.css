@@ -459,6 +459,8 @@ button.btn-secondary.book-pay-btn{border:1px solid rgba(255,255,255,0.15);backgr
 .testi-card{transition:border-color 0.2s,transform 0.2s,box-shadow 0.2s}
 .testi-card:hover{border-color:rgba(212,175,55,0.4);transform:translateY(-4px)}
 nav{border-bottom:1px solid rgba(212,175,55,0.08)}
+/* two client reviews: two equal columns on a computer */
+@media(min-width:901px){.testi-grid{grid-template-columns:repeat(2,1fr)}}
 /* phones: the header button and the footer links stay inside the screen */
 @media(max-width:900px){
   .footer-links{flex-wrap:wrap;justify-content:center;gap:12px 22px}
