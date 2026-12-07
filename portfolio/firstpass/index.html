@@ -1,0 +1,141 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FirstPass | RK Empires Intelligent Automations</title>
+<!-- SEO -->
+<meta name="description" content="FirstPass: Offline First Pass of Video Selects for Editors, Windows and Mac. A project by RK Empires Intelligent Automations.">
+<meta name="author" content="Raiven Kaizer Moreno">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://rk-empires.com/portfolio/firstpass/">
+<!-- Icons -->
+<link rel="icon" href="/assets/images/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rk-empires.com/portfolio/firstpass/">
+<meta property="og:title" content="FirstPass | RK Empires Intelligent Automations">
+<meta property="og:description" content="FirstPass: Offline First Pass of Video Selects for Editors, Windows and Mac. A project by RK Empires Intelligent Automations.">
+<meta property="og:image" content="https://rk-empires.com/assets/images/og-image.jpg">
+<meta property="og:site_name" content="RK Empires Intelligent Automations">
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FirstPass">
+<meta name="twitter:description" content="FirstPass: Offline First Pass of Video Selects for Editors, Windows and Mac. A project by RK Empires Intelligent Automations.">
+<meta name="twitter:image" content="https://rk-empires.com/assets/images/og-image.jpg">
+<meta name="theme-color" content="#0d0d0d">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/700.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/800.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/400.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/500.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/600.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/700.css" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<canvas id="canvas-bg"></canvas>
+
+<!-- NAV -->
+<nav>
+  <a href="/" class="nav-logo"><img src="/assets/images/rk-empires-logo-192.png" alt="RK Empires Intelligent Automations logo">RK<span>.</span>EMPIRES</a>
+  <ul class="nav-links">
+    <li><a href="/#about">About</a></li>
+    <li><a href="/#services">Services</a></li>
+    <li><a href="/portfolio/" class="active">Projects</a></li>
+    <li><a href="/#audit">Audit</a></li>
+    <li><a href="/#booking">Book a Call</a></li>
+  </ul>
+  <a href="/login" class="nav-cta"><span>Sign In</span></a>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div>
+    <div class="hero-tag">Application Project</div>
+    <h1 class="proj-h1"><span class="line2">FirstPass</span></h1>
+    <p class="hero-sub">Offline First Pass of Video Selects for Editors, Windows and Mac</p>
+  </div>
+</section>
+
+<!-- PROJECT BODY -->
+<section aria-label="Project details">
+  <div class="section-inner case-body proj-wide">
+    <a href="/portfolio/#applications" class="breadcrumb">&larr; Back to Projects</a>
+    <div class="case-meta">
+      <span class="port-tag">Electron</span><span class="port-tag">FFmpeg and FFprobe, bundled</span><span class="port-tag">Plain image maths</span><span class="port-tag">electron-builder + GitHub Actions</span>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-h3">Overview</h3>
+      <figure class="proj-shot"><img src="/assets/images/projects/firstpass/firstpass-main.jpg" alt="The main window: clip table, large preview with scores at the playhead, presets, tuning controls and the colour timeline of all footage." width="1544" height="921" loading="lazy"><figcaption>The main window: clip table, large preview with scores at the playhead, presets, tuning controls and the colour timeline of all footage.</figcaption></figure>
+      <p class="case-p">A desktop app that does the first pass of a video edit. It looks through a folder of footage, scores every clip for focus, exposure and motion with plain maths, keeps the best segments and exports a ready timeline for the editor.</p>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-h3">Problem Solved</h3>
+      <p class="case-p">After a shoot the editor spent the first hours scrubbing through every clip to find usable takes before the real edit could begin.</p>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-h3">Solution</h3>
+      <p class="case-p">FirstPass samples frames from every clip, scores them with no AI model and no upload, and builds a list of selects that can be tuned without analysing again. Flags mark clipping, low light, hard cuts, frozen frames, blur and shake, and each flag can be ignored, avoided or excluded. The selects export straight to the editing app.</p>
+      <figure class="proj-shot"><img src="/assets/images/projects/firstpass/firstpass-flags.jpg" alt="Flags with counts and what to do with each, the chart of every select by score and length, and the clip table." width="1544" height="921" loading="lazy"><figcaption>Flags with counts and what to do with each, the chart of every select by score and length, and the clip table.</figcaption></figure>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-h3">Tech Stack</h3>
+      <ul class="case-list"><li><span><strong>Electron</strong>: Windows and Mac desktop app</span></li><li><span><strong>FFmpeg and FFprobe, bundled</strong>: Reads almost any camera format and samples frames</span></li><li><span><strong>Plain image maths</strong>: Focus, exposure and motion scores, no AI model</span></li><li><span><strong>electron-builder + GitHub Actions</strong>: Windows installer and portable app, Mac builds for Apple silicon and Intel</span></li></ul>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-h3">Key Features</h3>
+      <ul class="case-list"><li><span>Six presets from All-rounder to Social media and Cleanup</span></li><li><span>Picture, exposure map and sharp edge views</span></li><li><span>Flags for clipping, low light, hard cuts, frozen frames, blur and shake</span></li><li><span>Tune the selects without analysing again</span></li><li><span>Export to DaVinci Resolve, Premiere Pro, Final Cut Pro, Avid, one MP4 or a CSV report</span></li><li><span>Save a project and reopen it with no analysis</span></li></ul>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-h3">Impact</h3>
+      <p class="case-p">The editor opens a timeline of the best takes instead of starting from raw footage, and the footage never leaves the computer.</p>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-h3">More Screens</h3>
+      <div class="proj-gallery">
+        <figure class="proj-shot"><img src="/assets/images/projects/firstpass/02-selects-grid.jpg" alt="The selects grid: the best segments of every clip with their scores." width="1544" height="921" loading="lazy"><figcaption>The selects grid: the best segments of every clip with their scores.</figcaption></figure>
+        <figure class="proj-shot"><img src="/assets/images/projects/firstpass/03-exposure-view.jpg" alt="Exposure map: shadows, mid tones, highlights and clipped areas in colour." width="1544" height="921" loading="lazy"><figcaption>Exposure map: shadows, mid tones, highlights and clipped areas in colour.</figcaption></figure>
+        <figure class="proj-shot"><img src="/assets/images/projects/firstpass/04-focus-view.jpg" alt="Sharp edge view, used to judge focus." width="1544" height="921" loading="lazy"><figcaption>Sharp edge view, used to judge focus.</figcaption></figure>
+        <figure class="proj-shot"><img src="/assets/images/projects/firstpass/06-action-preset-and-parameters.jpg" alt="The Action preset with its tuning controls; the selects update without analysing again." width="1544" height="921" loading="lazy"><figcaption>The Action preset with its tuning controls; the selects update without analysing again.</figcaption></figure>
+        <figure class="proj-shot"><img src="/assets/images/projects/firstpass/07-export-window.jpg" alt="Export: one MP4 video of every select." width="1544" height="921" loading="lazy"><figcaption>Export: one MP4 video of every select.</figcaption></figure>
+        <figure class="proj-shot"><img src="/assets/images/projects/firstpass/08-export-window-davinci-resolve.jpg" alt="Export to DaVinci Resolve as FCPXML, OpenTimelineIO, FCP7 XML or EDL, with score markers." width="1544" height="921" loading="lazy"><figcaption>Export to DaVinci Resolve as FCPXML, OpenTimelineIO, FCP7 XML or EDL, with score markers.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="proj-nav">
+      <a href="/portfolio/mydock/" class="breadcrumb">&larr; MyDock</a>
+      <a href="/portfolio/#applications" class="breadcrumb">All projects</a>
+      <a href="/portfolio/insight-lens/" class="breadcrumb">Insight Lens &rarr;</a>
+    </div>
+
+    <div class="audit-cta reveal">
+      <a href="https://calendly.com/rk-empires01/30min" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Book a free 30-minute discovery call via Calendly">Book a Free 30-Min Discovery Call</a>
+      <p class="audit-cta-note">Want something like this for your business? The discovery call is free and takes 30 minutes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">RK<span>.</span>EMPIRES <span class="footer-tagline">Intelligent Automations</span></div>
+  <div class="footer-text">&copy; 2026 RK Empires &middot; Raiven Kaizer Moreno &middot; Worldwide, Remote-First</div>
+  <div class="footer-links">
+    <a href="/#about">About</a><a href="/#services">Services</a><a href="/portfolio/">Projects</a><a href="/#audit">Audit</a><a href="/#booking">Book a Call</a><a href="/#contact">Contact</a>
+  </div>
+</footer>
+
+<script src="/assets/js/main.js"></script>
+</body>
+</html>

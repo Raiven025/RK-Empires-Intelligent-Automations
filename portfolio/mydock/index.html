@@ -1,0 +1,143 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MyDock | RK Empires Intelligent Automations</title>
+<!-- SEO -->
+<meta name="description" content="MyDock: Desktop Dock App for Mac and Windows, Built for a Photography Studio. A project by RK Empires Intelligent Automations.">
+<meta name="author" content="Raiven Kaizer Moreno">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://rk-empires.com/portfolio/mydock/">
+<!-- Icons -->
+<link rel="icon" href="/assets/images/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rk-empires.com/portfolio/mydock/">
+<meta property="og:title" content="MyDock | RK Empires Intelligent Automations">
+<meta property="og:description" content="MyDock: Desktop Dock App for Mac and Windows, Built for a Photography Studio. A project by RK Empires Intelligent Automations.">
+<meta property="og:image" content="https://rk-empires.com/assets/images/og-image.jpg">
+<meta property="og:site_name" content="RK Empires Intelligent Automations">
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MyDock">
+<meta name="twitter:description" content="MyDock: Desktop Dock App for Mac and Windows, Built for a Photography Studio. A project by RK Empires Intelligent Automations.">
+<meta name="twitter:image" content="https://rk-empires.com/assets/images/og-image.jpg">
+<meta name="theme-color" content="#0d0d0d">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/700.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5/800.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/400.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/500.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/600.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5/700.css" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<canvas id="canvas-bg"></canvas>
+
+<!-- NAV -->
+<nav>
+  <a href="/" class="nav-logo"><img src="/assets/images/rk-empires-logo-192.png" alt="RK Empires Intelligent Automations logo">RK<span>.</span>EMPIRES</a>
+  <ul class="nav-links">
+    <li><a href="/#about">About</a></li>
+    <li><a href="/#services">Services</a></li>
+    <li><a href="/portfolio/" class="active">Projects</a></li>
+    <li><a href="/#audit">Audit</a></li>
+    <li><a href="/#booking">Book a Call</a></li>
+  </ul>
+  <a href="/login" class="nav-cta"><span>Sign In</span></a>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div>
+    <div class="hero-tag">Application Project</div>
+    <h1 class="proj-h1"><span class="line2">MyDock</span></h1>
+    <p class="hero-sub">Desktop Dock App for Mac and Windows, Built for a Photography Studio</p>
+  </div>
+</section>
+
+<!-- PROJECT BODY -->
+<section aria-label="Project details">
+  <div class="section-inner case-body proj-wide">
+    <a href="/portfolio/#applications" class="breadcrumb">&larr; Back to Projects</a>
+    <div class="case-meta">
+      <span class="port-tag">Rust + egui</span><span class="port-tag">Offline speech model</span><span class="port-tag">ffmpeg + gifski</span><span class="port-tag">GitHub Actions on a real Mac</span>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-h3">Overview</h3>
+      <figure class="proj-shot"><img src="/assets/images/projects/mydock/mydock-docks.jpg" alt="Four of the dock looks: a preset with widgets, folders and running apps, a full widget bar, and the light glass style." width="1600" height="610" loading="lazy"><figcaption>Four of the dock looks: a preset with widgets, folders and running apps, a full widget bar, and the light glass style.</figcaption></figure>
+      <p class="case-p">A desktop dock app built for a real estate photography studio owner who works on a Mac. It puts a customisable dock on the screen with widgets, folders and running apps, plus three everyday tools the client asked for: talk to type, a drag wheel for converting and sharing files, and a video to GIF maker.</p>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-h3">Problem Solved</h3>
+      <p class="case-p">The client used several separate small apps for dictation, file conversion and making GIFs, and wanted one dock that does all of it and looks the way he likes.</p>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-h3">Solution</h3>
+      <p class="case-p">A native app written in Rust. Talk to type runs a speech model on the computer, downloaded once, so nothing is sent online. The drag wheel converts a file to JPG, HEIC, WEBP, AVIF or TIFF, or copies, opens or shares it. The GIF maker trims a video and exports a GIF with bundled helpers. The dock itself has 13 widgets, 12 colour palettes, presets, a glass look and a wallpaper maker.</p>
+      <figure class="proj-shot"><img src="/assets/images/projects/mydock/mydock-tools.jpg" alt="The Tools page: talk to type with its keys and speech model, the drag wheel and the GIF maker." width="800" height="560" loading="lazy"><figcaption>The Tools page: talk to type with its keys and speech model, the drag wheel and the GIF maker.</figcaption></figure>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-h3">Tech Stack</h3>
+      <ul class="case-list"><li><span><strong>Rust + egui</strong>: The dock, widgets and settings windows</span></li><li><span><strong>Offline speech model</strong>: Talk to type with no internet after the first download</span></li><li><span><strong>ffmpeg + gifski</strong>: Video to GIF, bundled with the app</span></li><li><span><strong>GitHub Actions on a real Mac</strong>: Mac and Windows builds, engine tests and a picture of every window on each change</span></li></ul>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-h3">Key Features</h3>
+      <ul class="case-list"><li><span>Talk to type: hold two keys, speak, the words are typed into any app</span></li><li><span>Drag wheel with file formats and quick actions</span></li><li><span>Video to GIF with trimming</span></li><li><span>13 widgets including clock, weather, music, focus timer and system meters</span></li><li><span>12 palettes, presets, glass look and wallpaper maker</span></li><li><span>Folders and running apps on the dock</span></li></ul>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-h3">Impact</h3>
+      <p class="case-p">One app replaces several separate tools on the client&#8217;s Mac, and every change is built and checked on a real Mac before it is delivered.</p>
+    </div>
+
+    <div class="case-block reveal">
+      <h3 class="case-h3">More Screens</h3>
+      <div class="proj-gallery">
+        <figure class="proj-shot"><img src="/assets/images/projects/mydock/looks-page.jpg" alt="Looks: 12 colour palettes, glass styles, presets and your own colours." width="800" height="560" loading="lazy"><figcaption>Looks: 12 colour palettes, glass styles, presets and your own colours.</figcaption></figure>
+        <figure class="proj-shot"><img src="/assets/images/projects/mydock/widgets-page.jpg" alt="Widgets: add, order and remove the widgets on each dock." width="800" height="560" loading="lazy"><figcaption>Widgets: add, order and remove the widgets on each dock.</figcaption></figure>
+        <figure class="proj-shot"><img src="/assets/images/projects/mydock/wheels.jpg" alt="The drag wheel: hold Shift for file formats, Control for actions such as AirDrop and Copy path." width="630" height="300" loading="lazy"><figcaption>The drag wheel: hold Shift for file formats, Control for actions such as AirDrop and Copy path.</figcaption></figure>
+        <figure class="proj-shot tall"><img src="/assets/images/projects/mydock/wheel-saved.jpg" alt="A file converted to a full size JPG from the wheel." width="300" height="300" loading="lazy"><figcaption>A file converted to a full size JPG from the wheel.</figcaption></figure>
+        <figure class="proj-shot tall"><img src="/assets/images/projects/mydock/gif-edit.jpg" alt="Video to GIF: a clip loaded and ready to trim and export." width="560" height="642" loading="lazy"><figcaption>Video to GIF: a clip loaded and ready to trim and export.</figcaption></figure>
+        <figure class="proj-shot tall"><img src="/assets/images/projects/mydock/dock-widgets-vertical.jpg" alt="A vertical dock with clock, analog clock, date and weather widgets." width="408" height="970" loading="lazy"><figcaption>A vertical dock with clock, analog clock, date and weather widgets.</figcaption></figure>
+        <figure class="proj-shot tall"><img src="/assets/images/projects/mydock/player.jpg" alt="The large music player." width="460" height="620" loading="lazy"><figcaption>The large music player.</figcaption></figure>
+        <figure class="proj-shot"><img src="/assets/images/projects/mydock/pill-listening.jpg" alt="Talk to type listening, shown as a small pill on the screen." width="520" height="60" loading="lazy"><figcaption>Talk to type listening, shown as a small pill on the screen.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="proj-nav">
+      <a href="/portfolio/pivot-webaudit/" class="breadcrumb">&larr; PIVOT WebAudit</a>
+      <a href="/portfolio/#applications" class="breadcrumb">All projects</a>
+      <a href="/portfolio/firstpass/" class="breadcrumb">FirstPass &rarr;</a>
+    </div>
+
+    <div class="audit-cta reveal">
+      <a href="https://calendly.com/rk-empires01/30min" target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Book a free 30-minute discovery call via Calendly">Book a Free 30-Min Discovery Call</a>
+      <p class="audit-cta-note">Want something like this for your business? The discovery call is free and takes 30 minutes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">RK<span>.</span>EMPIRES <span class="footer-tagline">Intelligent Automations</span></div>
+  <div class="footer-text">&copy; 2026 RK Empires &middot; Raiven Kaizer Moreno &middot; Worldwide, Remote-First</div>
+  <div class="footer-links">
+    <a href="/#about">About</a><a href="/#services">Services</a><a href="/portfolio/">Projects</a><a href="/#audit">Audit</a><a href="/#booking">Book a Call</a><a href="/#contact">Contact</a>
+  </div>
+</footer>
+
+<script src="/assets/js/main.js"></script>
+</body>
+</html>
